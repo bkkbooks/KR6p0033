@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6p0033/v1
+canonical_location: https://kanripo.org/bkk/KR6p0033/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 念佛超脫輪迴捷徑經
+  identifiers:
+    alt_id:
+    - X01n0013
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X01/X01n0013.xml
+    old_id: X01n0013
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0033_000.yaml, hash: 'sha256:7d00556d787188278b52d78ee2ffb744bfcdfede44fe322788317cf1e37a3ec0'}
+  - {seq: 1, filename: KR6p0033_001.yaml, hash: 'sha256:456b45379686d57e4f63f5efdfba3db646c5f15318f232ce4d488f8cbfa42873'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6p0033_001.markers.yaml, hash: 'sha256:54d341d89fd444e28fbf1791a0f8ca9c59b31dffe67228b17ce70e006499f1c7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0033_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1173
+  label: 念佛超脫輪迴捷徑經
+  type: juan
+  level: 1
+hash: sha256:1b15fcb7df481343af2eca26ba673abfde0dd7ab684d5be07668ee601aa8f03b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

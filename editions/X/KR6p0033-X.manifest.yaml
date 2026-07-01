@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6p0033/X/v1
+canonical_location: https://kanripo.org/bkk/KR6p0033/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 念佛超脫輪迴捷徑經
+  identifiers:
+    krp: KR6p0033
+    cbeta: X01n0013
+    cbeta_old_id: X01n0013
+    authorityid: CA0002355
+    json_key: X0013
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X01/X01n0013.xml
+    old_id: X01n0013
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0033_000-X.yaml, hash: 'sha256:7d00556d787188278b52d78ee2ffb744bfcdfede44fe322788317cf1e37a3ec0'}
+  - {seq: 1, filename: KR6p0033_001-X.yaml, hash: 'sha256:5d50c055381d3a07199ccfd5427c9bd17ebade928ecfeaa3594ccfe68c4195a2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0033_000-X.markers.yaml, hash: 'sha256:47815cfda991c6032cfd919b10f2ff8b78019b4d187570aabca4dccb904dee3c'}
+  - {seq: 1, role: markers, filename: assets/KR6p0033_001-X.markers.yaml, hash: 'sha256:1840c5592da5981b349ed717ddd2fa86b18c316f79c2a0e5512965f5b38cf5b9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0033_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1173
+  label: 念佛超脫輪迴捷徑經
+  type: juan
+  level: 1
+hash: sha256:72d59c3cca355fae89eb2d69b1a06cc996329f0d157edcd66cf05cd9c2782fe9
