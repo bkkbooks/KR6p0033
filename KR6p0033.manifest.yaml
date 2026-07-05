@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0033_000.yaml, hash: 'sha256:7d00556d787188278b52d78ee2ffb744bfcdfede44fe322788317cf1e37a3ec0'}
-  - {seq: 1, filename: KR6p0033_001.yaml, hash: 'sha256:456b45379686d57e4f63f5efdfba3db646c5f15318f232ce4d488f8cbfa42873'}
+  - {seq: 1, filename: KR6p0033_001.yaml, hash: 'sha256:5d50c055381d3a07199ccfd5427c9bd17ebade928ecfeaa3594ccfe68c4195a2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6p0033_001.markers.yaml, hash: 'sha256:54d341d89fd444e28fbf1791a0f8ca9c59b31dffe67228b17ce70e006499f1c7'}
+  - {seq: 0, role: markers, filename: assets/KR6p0033_000.markers.yaml, hash: 'sha256:e06fb48900f41bd07fff0b372e5c00d0b38cd70442cc5619a7be8a303729491d'}
+  - {seq: 1, role: markers, filename: assets/KR6p0033_001.markers.yaml, hash: 'sha256:aef6fb39a713e818be132f777c86d537cc9a885973e1c5ad5ac8ad19abfabd8f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 念佛超脫輪迴捷徑經
   type: juan
   level: 1
-hash: sha256:1b15fcb7df481343af2eca26ba673abfde0dd7ab684d5be07668ee601aa8f03b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f15bc6728a1e172273cbf10efcb10dd3188667a71543a894960111e2dfbcfe78
